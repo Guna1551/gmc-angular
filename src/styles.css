@@ -1,0 +1,24 @@
+/* You can add global styles to this file, and also import other style files */
+/* ============================================================
+   THEME: Warm Neutral + Teal Accent (for Angular 20, pure CSS)
+   ============================================================ */
+
+/* ---------- COLOR VARIABLES ---------- */
+:root {
+  --primary: #0ea5a4;         /* teal primary */
+  --primary-dark: #0b8b89;
+  --accent: #ff7a59;          /* coral accent */
+  --surface: #0ea5a4;         /* page background */
+  --surface-2:#0b8b89;       /* card surface */
+  --muted: rgba(242, 246, 248, 0.75);
+  --border: rgba(255, 255, 255, 0.05);
+  --shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- BASE ---------- */
+body {
+  background: #f2f6f8;;
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+

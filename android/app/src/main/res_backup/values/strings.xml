@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GMCApp</string>
+    <string name="title_activity_main">GMCApp</string>
+    <string name="package_name">com.gmc.gmcapp</string>
+    <string name="custom_url_scheme">com.gmc.gmcapp</string>
+</resources>

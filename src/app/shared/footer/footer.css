@@ -1,0 +1,82 @@
+/* Footer improvements */
+.footer {
+  background: linear-gradient(180deg, rgb(0, 0, 0) 0%, rgb(0, 0, 0) 100%);
+  color: #d6dce6;
+  border-top: 4px solid rgba(255,255,255,0.02);
+  font-size: 0.95rem;
+}
+
+.footer .footer-item h3,
+.footer .footer-item h4 {
+  letter-spacing: 0.2px;
+}
+
+.footer p { color: rgba(255,255,255,0.82); }
+
+/* Social buttons: slightly larger, subtle hover */
+.social-group .btn {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.03);
+  transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+.social-group .btn:hover {
+  transform: translateY(-3px);
+  background: rgba(255,255,255,0.06);
+  box-shadow: 0 6px 18px rgba(3,8,20,0.35);
+  color: #fff;
+}
+
+i {
+  color: #0b8b89;
+}
+
+/* Useful links list styling */
+.footer-links a {
+  display: block;
+  color: rgba(255,255,255,0.9);
+  padding: 6px 0;
+  transition: color .15s ease, padding-left .15s ease;
+}
+.footer-links a:hover {
+  color: #cfe6ff;
+  padding-left: 6px;
+}
+
+/* Contact blocks */
+.contact-block .btn-xl-square {
+  min-width: 72px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-block h4 { margin-bottom: 6px; color:#ffffff; font-weight:600; }
+.contact-link {
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+}
+.contact-link:hover { color: #cfe6ff; text-decoration: underline; }
+
+/* Copyright bar */
+.copyright {
+  background: linear-gradient(180deg, #0b8b89, #0b8b89);
+  color: rgba(0, 0, 0, 0.85);
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+.copyright a.border-bottom {
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1px dashed rgba(255,255,255,0.04);
+}
+.copyright a:hover { color: #fff; }
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+  .footer .contact-block { align-items: flex-start; }
+  .social-group .btn { width: 50px; height: 50px; }
+}

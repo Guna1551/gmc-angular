@@ -1,0 +1,66 @@
+
+.service-item,
+.feature-item,
+.card-shadow {
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  transition: transform 0.28s cubic-bezier(.2,.9,.3,1), box-shadow 0.28s ease, border-color 0.28s ease;
+  overflow: hidden;
+}
+
+/* Hover lift for cards (subtle) */
+.service-item:hover,
+.feature-item:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: var(--shadow);
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Service images keep same behaviour; image top stays dark so text areas read well */
+.service-item .service-img img {
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.8) contrast(1.03);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.service-item:hover .service-img img {
+  transform: translateY(-5px) scale(1.03);
+  filter: brightness(0.9);
+}
+
+/* Make the content area (rounded-bottom) readable on teal */
+.service-item .rounded-bottom,
+.feature-item {
+  background: transparent; /* use the card's background */
+  color: var(--text);
+}
+.service-item ,
+.service-item .h5 {
+  color: rgba(255,255,255,0.95);
+  text-decoration: none;
+}
+.service-item p,
+.feature-item p {
+  color: rgba(255,255,255,0.9);
+}
+
+/* Buttons inside cards */
+/* ---------- SERVICE BUTTON STYLE UPDATE ---------- */
+.service-item .btn {
+  background: #ffffff !important;       /* white background */
+  color: var(--primary) !important;     /* teal text */
+  border: 2px solid #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(14, 165, 164, 0.15);
+  transition: all 0.25s ease;
+}
+
+.service-item .btn:hover {
+  background: #0b8b89 !important;       /* teal-blue hover background */
+  color: #ffffff !important;            /* white text on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #0b8b89;
+}

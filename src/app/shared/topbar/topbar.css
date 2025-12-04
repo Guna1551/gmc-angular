@@ -1,0 +1,33 @@
+.topbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 600;
+    vertical-align: middle;
+    margin-left: 8px;
+    color: #0ea5a4;
+}
+
+.topbar .dropdown .dropdown-menu a:hover {
+    background: #0ea5a4;
+    color: white;
+}
+
+a {
+    color: #0ea5a4;
+}
+
+i {
+    color: #0ea5a4;
+}
+
+.topbar .dropdown .dropdown-menu {
+    transform: rotateX(0deg);
+    visibility: visible;
+    background:white;
+    padding-top: 10px;
+    border: 0;
+    transition: .5s;
+    opacity: 1;
+}
+/*** Topbar End ***/
